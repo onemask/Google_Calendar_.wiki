@@ -37,7 +37,6 @@ abstract class ActivityBindModule {
     @ContributesAndroidInjector(modules = [MainModule::class])
     abstract fun mainActivity()  : MainActivity
 }
-}
 ```
 >@ContributesAndroidInjector 는 binding 해주는 애. < br/>
  MainModule.class 에 가보면 내가 Fragment로 선언한 class들이 정의되어 있다. 
