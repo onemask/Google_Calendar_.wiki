@@ -8,10 +8,10 @@ Apple이 Fruit class 를 상속받아야 하는 경우에
 Fruit  class 안에  new Furit() 이라는 객체를 생성하지 않고. 
 외부 Container에서 Fruit라는 객체를 생성하여 Injection 하는 것을 뜻한다. 
 
-**Why? **
+**Why?**
 :  클래스와의 의존관계를 줄인다. 
 
-**How? **
+**How?**
 
 * Setting 
 ```{.kotlin}
@@ -24,7 +24,7 @@ kapt 'com.google.dagger:dagger-android-processor:2.17'
 kapt 'com.google.dagger:dagger-compiler:2.17' 
 }
 ```
-**Dagger의 annotation  **
+**Dagger의 annotation**
 1. Moudule  & Provide: 정의한 객체나 함수를 선언한다. 
 2. Inject  : 선언한 객체를 주입시킨다. 
 3. Component :  선택된 Module이 DI를 사용할 수 있게 한다. 
