@@ -31,8 +31,6 @@ kapt 'com.google.dagger:dagger-compiler:2.17'
 ***
 @Module <br/>
  > 삽입 할 수 있는 객체를 제공한다. 
-
-@Module
 ```{.kotlin}
 abstract class ActivityBindModule {
     @ActivityScoped
