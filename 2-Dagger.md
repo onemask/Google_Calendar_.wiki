@@ -9,10 +9,9 @@ Fruit  class 안에  new Furit() 이라는 객체를 생성하지 않고.
 외부 Container에서 Fruit라는 객체를 생성하여 Injection 하는 것을 뜻한다. 
 
 **Why?**
-:  클래스와의 의존관계를 줄인다. 
+:  클래스와의 의존관계를 줄인다. <br />
 
 **How?**
-
 * Setting 
 ```{.kotlin}
 build.gradle (Module : app )
