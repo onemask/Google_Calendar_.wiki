@@ -29,8 +29,8 @@ kapt 'com.google.dagger:dagger-compiler:2.17'
 3. Component :  선택된 Module이 DI를 사용할 수 있게 한다. 
 
 ***
-@Module
- : 삽입 할 수 있는 객체를 제공한다. 
+@Module <br/>
+ > 삽입 할 수 있는 객체를 제공한다. 
 
 @Module
 ```{.kotlin}
@@ -41,8 +41,8 @@ abstract class ActivityBindModule {
 }
 }
 ```
-    @ContributesAndroidInjector 는 binding 해주는 애. 
-    MainModule.class 에 가보면 내가 Fragment로 선언한 class들이 정의되어 있다. 
+>@ContributesAndroidInjector 는 binding 해주는 애. < br/>
+ MainModule.class 에 가보면 내가 Fragment로 선언한 class들이 정의되어 있다. 
 ***
  > @Scope : 객체가 생성되서 메모리를 가질 수 있는 범위. 
 ```{.kotlin}
@@ -68,19 +68,20 @@ interface ApplicationComponent : AndroidInjector<BaseApplication>{
 }
 }
  ```
-*  ApplicationComponent를 빌드시키면 prefix로 Dagger(Interface)이름이 만들어지는데 BaseApplication은 Dagger(interface)의 이름으로 bind() 해주면 된다. 
+> ApplicationComponent를 빌드시키면 prefix로 Dagger(Interface)이름이 만들어지는데 BaseApplication은 Dagger(interface)의 이름으로 bind() 해주면 된다. 
 
 ***
 @Provides 
-: 생성된 객체에 메소드를 정의한다.
+> 생성된 객체에 메소드를 정의한다.
  이 메소드에서 리턴된 객체는 di에 이용될 수 있다. 
 ***
 @Inject  
-: 생성된 객체를 사용한다. 
+> 생성된 객체를 사용한다. 
+```{.kotlin}
 @Inject
 lateinit var googleAccountCredential: GoogleAccountCredential
-
-구글 인증을 위해 필요한 객체를 외부에서 만들고 
+```
+>구글 인증을 위해 필요한 객체를 외부에서 만들고 
 이를 주입 시켜주기 위하여 
 Inject라는 annotationd을 이용한다. 
 
