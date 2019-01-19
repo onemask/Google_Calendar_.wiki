@@ -2,11 +2,11 @@
 : 외부에서 객체를 생성하여 주입한다. 
 
 >Dependency Injection 
-SOLID 중 D 의존성 역전 관계에 뿌리를 두고 있다. 
+SOLID 중 D 의존성 역전 관계에 뿌리를 두고 있다. <br />
 class Fruit - > class Apple
 Apple이 Fruit class 를 상속받아야 하는 경우에 
 Fruit  class 안에  new Furit() 이라는 객체를 생성하지 않고. 
-외부 Container에서 Fruit라는 객체를 생성하여 Injection 하는 것을 뜻한다. `
+외부 Container에서 Fruit라는 객체를 생성하여 Injection 하는 것을 뜻한다. 
 
 **Why? **
 :  클래스와의 의존관계를 줄인다. 
